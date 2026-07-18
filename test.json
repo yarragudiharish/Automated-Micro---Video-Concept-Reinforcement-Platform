@@ -1,0 +1,14 @@
+[
+  { 
+    "slide": 1, 
+    "title": "Introduction", 
+    "content": ["What is it?", "Why is it important?", "Core Concept Outline"], 
+    "narration": "Welcome to this module." 
+  },
+  { 
+    "slide": 2, 
+    "title": "Key Mechanics & Theory", 
+    "content": ["Step-by-step breakdown", "Underlying principles", "Historical context"], 
+    "narration": "Let's dive into the key mechanics." 
+  }
+]

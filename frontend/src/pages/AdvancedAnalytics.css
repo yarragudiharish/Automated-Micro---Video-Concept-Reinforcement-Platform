@@ -1,0 +1,189 @@
+/* ─── Advanced Analytics Page ──────────────────────────────────────────────── */
+.aa-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 60px;
+}
+
+.aa-loading {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; height: 60vh; gap: 16px;
+  color: #64748b; font-size: 1rem; font-weight: 500; position: relative; z-index: 2;
+}
+
+/* ── Header ── */
+.aa-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  flex-wrap: wrap; gap: 16px;
+  background: linear-gradient(135deg, rgba(108,99,255,0.12), rgba(16,185,129,0.08));
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 20px; padding: 28px 32px; margin-bottom: 20px;
+  box-shadow: 0 8px 32px rgba(31,38,135,0.06);
+}
+.aa-header h1 { font-size: 1.8rem; font-weight: 800; color: #0f172a; margin: 0 0 6px; }
+.aa-header p  { color: #64748b; font-size: 0.9rem; margin: 0; }
+
+.aa-back-btn {
+  background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.9);
+  border-radius: 10px; padding: 10px 18px; color: #6c63ff; font-weight: 600;
+  font-size: 0.85rem; cursor: pointer; transition: all 0.2s; white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+}
+.aa-back-btn:hover { background: white; box-shadow: 0 4px 12px rgba(108,99,255,0.15); }
+
+/* ── Tabs ── */
+.aa-tabs {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  background: rgba(255,255,255,0.5); backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.7); border-radius: 14px;
+  padding: 8px; margin-bottom: 24px;
+}
+.aa-tab {
+  padding: 10px 20px; border-radius: 10px; border: none; cursor: pointer;
+  font-size: 0.85rem; font-weight: 600; color: #64748b; background: transparent;
+  transition: all 0.25s; font-family: 'Inter', sans-serif; text-transform: capitalize;
+}
+.aa-tab:hover  { background: rgba(108,99,255,0.08); color: #6c63ff; }
+.aa-tab.active { background: #6c63ff; color: #fff; box-shadow: 0 4px 12px rgba(108,99,255,0.25); }
+
+/* ── Card ── */
+.aa-card {
+  background: rgba(255,255,255,0.55); backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255,255,255,0.7); border-radius: 16px;
+  padding: 22px 24px; box-shadow: 0 4px 16px rgba(31,38,135,0.05);
+}
+.aa-card-title {
+  font-size: 1rem; font-weight: 700; color: #0f172a; margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+
+/* ── Overview Grid ── */
+.aa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.aa-risk-card { grid-column: 1; }
+.aa-nn-card   { grid-column: 2; }
+
+.aa-risk-body { display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+.aa-risk-info { flex: 1; min-width: 160px; }
+.aa-risk-label { font-size: 1.3rem; font-weight: 800; margin-bottom: 6px; }
+.aa-risk-desc  { font-size: 0.82rem; color: #475569; margin: 0 0 12px; line-height: 1.5; }
+.aa-risk-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.aa-risk-chips span { font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 100px; }
+
+/* ── Metrics Grid ── */
+.aa-metrics-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+}
+.aa-metric-tile {
+  text-align: center; padding: 14px 8px; border-radius: 12px;
+  background: rgba(255,255,255,0.6); border: 1px solid; display: flex;
+  flex-direction: column; align-items: center; gap: 4px;
+  transition: transform 0.2s;
+}
+.aa-metric-tile:hover { transform: translateY(-2px); }
+
+/* ── Neural Net ── */
+.aa-nn-wrap { padding: 0; }
+.aa-nn-title { font-size: 0.9rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; }
+.aa-nn-desc { font-size: 0.78rem; color: #64748b; margin-top: 10px; line-height: 1.5; }
+
+/* ── Bar / Line Charts ── */
+.aa-chart-wrap { margin-bottom: 12px; }
+.aa-chart-label { font-size: 11px; font-weight: 600; color: #94a3b8; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+.aa-empty-chart { padding: 20px; text-align: center; color: #94a3b8; font-size: 0.85rem; }
+
+/* ── Subject Grid ── */
+.aa-subj-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+}
+.aa-subj-card {
+  background: rgba(255,255,255,0.55); backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.7); border-top-width: 3px; border-top-style: solid;
+  border-radius: 16px; padding: 22px 24px;
+  box-shadow: 0 4px 16px rgba(31,38,135,0.05); transition: transform 0.2s;
+}
+.aa-subj-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(31,38,135,0.08); }
+.aa-subj-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.aa-subj-name { font-size: 1rem; font-weight: 700; }
+.aa-subj-sub  { font-size: 0.75rem; color: #94a3b8; margin-top: 2px; }
+.aa-stat-bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.aa-stat-bar-label { font-size: 12px; color: #475569; width: 120px; flex-shrink: 0; }
+.aa-stat-bar-track { flex: 1; height: 8px; background: #e2e8f0; border-radius: 4px; overflow: hidden; }
+.aa-stat-bar-fill  { height: 100%; border-radius: 4px; transition: width 1s ease; }
+.aa-stat-bar-val   { font-size: 11px; font-weight: 700; color: #475569; width: 50px; text-align: right; }
+.aa-subj-grade { margin-top: 14px; }
+.aa-subj-grade span { display: inline-block; padding: 5px 14px; border-radius: 100px; font-size: 12px; font-weight: 600; border-style: solid; border-width: 1px; }
+
+/* ── Quiz Table ── */
+.aa-quiz-section .aa-card { }
+.aa-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.aa-table thead tr { background: #f1f5f9; }
+.aa-table th { padding: 10px 12px; text-align: left; font-weight: 600; color: #64748b; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid #e2e8f0; }
+.aa-table td { padding: 10px 12px; color: #1e293b; border-bottom: 1px solid #f1f5f9; }
+.aa-table tr:hover td { background: #f8fafc; }
+.aa-subj-badge  { padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.aa-status-chip { padding: 3px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; }
+.aa-status-chip.pass { background: #dcfce7; color: #166534; }
+.aa-status-chip.fail { background: #fee2e2; color: #991b1b; }
+.aa-quiz-legend { font-size: 12px; color: #64748b; margin-top: 10px; display: flex; align-items: center; gap: 4px; }
+.aa-legend-dot  { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: middle; }
+
+/* ── Cloud & Offline ── */
+.aa-cloud-meter { padding: 8px 0; }
+.aa-cloud-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; font-weight: 600; color: #0f172a; margin-bottom: 10px; }
+.aa-cloud-bar { width: 100%; height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; }
+.aa-cloud-fill { height: 100%; border-radius: 5px; transition: width 1s ease; }
+.aa-cloud-bot { display: flex; justify-content: space-between; font-size: 11px; color: #64748b; margin-top: 8px; }
+.aa-sync-badge { color: #10b981; font-weight: 700; }
+.aa-cloud-details { margin-top: 20px; border-top: 1px solid #f1f5f9; padding-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+.aa-cloud-detail-row { display: flex; justify-content: space-between; font-size: 13px; color: #475569; padding: 6px 0; border-bottom: 1px solid #f8fafc; }
+
+.aa-offline-desc { font-size: 0.85rem; color: #64748b; margin-bottom: 16px; }
+.aa-empty-offline { text-align: center; padding: 32px; color: #94a3b8; }
+.aa-offline-list { display: flex; flex-direction: column; gap: 10px; }
+.aa-offline-item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.8); border-radius: 12px; transition: all 0.2s; }
+.aa-offline-item:hover { background: rgba(255,255,255,0.85); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.aa-offline-icon { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+.aa-offline-info { flex: 1; min-width: 0; }
+.aa-offline-title { font-size: 0.88rem; font-weight: 600; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.aa-offline-meta  { font-size: 0.75rem; color: #94a3b8; margin-top: 2px; }
+.aa-dl-progress { height: 4px; background: #e2e8f0; border-radius: 2px; margin-top: 6px; overflow: hidden; }
+.aa-dl-bar { height: 100%; background: #6c63ff; border-radius: 2px; width: 0; animation: dlProgress 1.8s ease forwards; }
+@keyframes dlProgress { from { width: 0 } to { width: 100% } }
+.aa-dl-btn {
+  padding: 8px 14px; border: 1px solid #6c63ff; border-radius: 8px; background: transparent;
+  color: #6c63ff; font-size: 0.8rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+  transition: all 0.2s; font-family: 'Inter', sans-serif; flex-shrink: 0;
+}
+.aa-dl-btn:hover:not(:disabled) { background: #6c63ff; color: #fff; }
+.aa-dl-btn.saved   { border-color: #10b981; color: #10b981; background: rgba(16,185,129,0.08); }
+.aa-dl-btn.loading { opacity: 0.6; cursor: wait; }
+
+/* ── Multilingual ── */
+.aa-lang-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.aa-lang-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 12px; background: rgba(255,255,255,0.6); border: 1px solid; border-radius: 12px; text-align: center; transition: transform 0.2s; }
+.aa-lang-card:hover { transform: translateY(-2px); }
+.aa-lang-badge { display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; }
+.aa-lang-badge.available { background: #dcfce7; color: #166534; }
+.aa-lang-badge.soon      { background: #f1f5f9; color: #94a3b8; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .aa-grid       { grid-template-columns: 1fr; }
+  .aa-risk-card, .aa-nn-card { grid-column: 1; }
+  .aa-subj-grid  { grid-template-columns: 1fr; }
+  .aa-lang-grid  { grid-template-columns: repeat(2, 1fr); }
+  .aa-metrics-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .aa-main { padding: 0 12px 48px; }
+  .aa-header { padding: 20px 18px; }
+  .aa-lang-grid { grid-template-columns: repeat(2, 1fr); }
+  .aa-metrics-grid { grid-template-columns: repeat(2, 1fr); }
+  .aa-tabs { gap: 4px; }
+  .aa-tab { padding: 8px 12px; font-size: 0.78rem; }
+}

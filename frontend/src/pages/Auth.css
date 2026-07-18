@@ -1,0 +1,348 @@
+/* ══════════════════════════════════════════════════════
+   AUTH PAGES — Premium Glassmorphism Design
+   ══════════════════════════════════════════════════════ */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Video Background */
+.auth-bg-video-container {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.auth-bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  opacity: 1; /* Make video fully visible */
+}
+
+.auth-bg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background: transparent;
+  pointer-events: none;
+}
+
+/* Animated gradient orbs */
+.auth-orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.15;
+  animation: orbFloat 12s ease-in-out infinite;
+  z-index: 0;
+}
+.auth-orb-1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, #4f46e5, #7c3aed);
+  top: -120px; left: -100px;
+}
+.auth-orb-2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, #0ea5e9, #6c63ff);
+  bottom: -80px; right: -80px;
+  animation-delay: 4s;
+}
+.auth-orb-3 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, #f59e0b, #ec4899);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 2s;
+  opacity: 0.08;
+}
+@keyframes orbFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -20px) scale(1.05); }
+  66% { transform: translate(-20px, 30px) scale(0.95); }
+}
+
+/* ── Header Branding ── */
+.auth-header {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: 36px;
+  animation: fadeInDown 0.8s ease;
+}
+.auth-header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+.auth-header-logo-img {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.5)) contrast(1.1) brightness(1.15);
+  animation: iconFloat 4s ease-in-out infinite;
+}
+.auth-header-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 4px 20px rgba(79,70,229,0.4);
+  animation: iconFloat 4s ease-in-out infinite;
+}
+@keyframes iconFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.auth-header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.auth-header-subtitle {
+  font-size: 0.95rem;
+  color: #f1f5f9;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.8);
+  letter-spacing: 0.5px;
+}
+
+/* ── Login Cards Container ── */
+.auth-cards-row {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 28px;
+  animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+/* ── Glassmorphism Login Card ── */
+.auth-glass-card {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(2px) saturate(110%);
+  -webkit-backdrop-filter: blur(2px) saturate(110%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 36px 32px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.auth-glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+}
+.auth-glass-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,255,255,1);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2), 0 0 40px rgba(255,255,255,0.4);
+}
+
+/* Card accent stripe */
+.auth-card-accent {
+  position: absolute;
+  top: 0;
+  left: 32px;
+  right: 32px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+}
+
+/* Card header */
+.auth-card-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+.auth-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.1);
+}
+.auth-card-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 4px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+.auth-card-desc {
+  font-size: 0.85rem;
+  color: #e2e8f0;
+  margin: 0;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* ── Tabs ── */
+.auth-tabs-v2 {
+  display: flex;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 3px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+.auth-tab-v2 {
+  flex: 1;
+  padding: 9px 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #f1f5f9;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+.auth-tab-v2.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ── Form inside glass card ── */
+.auth-glass-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.auth-glass-form .form-group { gap: 5px; }
+.auth-glass-form .form-label {
+  font-size: 0.82rem;
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+.auth-glass-form .form-input,
+.auth-glass-form .form-select {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-size: 0.9rem;
+  padding: 11px 14px;
+  border-radius: 10px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+.auth-glass-form .form-input::placeholder { color: rgba(255, 255, 255, 0.8); text-shadow: none; }
+.auth-glass-form .form-input:focus,
+.auth-glass-form .form-select:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+  outline: none;
+}
+.auth-glass-form .form-select option {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 8px;
+}
+
+/* ── Login button ── */
+.auth-login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 6px;
+}
+.auth-login-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+.auth-login-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ── Footer links ── */
+.auth-footer {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: 28px;
+  animation: fadeInUp 0.8s ease 0.4s both;
+}
+.auth-footer p {
+  font-size: 0.9rem;
+  color: #f1f5f9;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.8);
+  font-weight: 500;
+  margin: 0;
+}
+.auth-footer a {
+  color: #818cf8;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.auth-footer a:hover { color: #a5b4fc; }
+
+/* ── Animations ── */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Mobile ── */
+@media (max-width: 820px) {
+  .auth-cards-row { flex-direction: column; align-items: center; }
+  .auth-glass-card { width: 100%; max-width: 400px; }
+  .auth-header h1 { font-size: 1.7rem; }
+}

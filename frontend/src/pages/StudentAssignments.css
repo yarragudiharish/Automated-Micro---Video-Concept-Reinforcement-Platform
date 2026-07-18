@@ -1,0 +1,167 @@
+.sa-header {
+  margin-bottom: 32px;
+}
+
+.sa-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sa-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px) saturate(200%);
+  -webkit-backdrop-filter: blur(24px) saturate(200%);
+  border: 1px solid rgba(255,255,255,0.8);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(31, 38, 135, 0.05);
+  transition: all 0.3s;
+}
+
+.sa-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 45px rgba(31, 38, 135, 0.08);
+}
+
+.sa-card.graded { border-left: 6px solid #10b981; }
+.sa-card.submitted { border-left: 6px solid #f59e0b; }
+
+.sa-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sa-subject-badge {
+  background: #e0f2fe;
+  color: #0284c7;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 100px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.sa-title {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #0f172a;
+}
+
+.sa-status-badge {
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.sa-status-badge.graded { background: #dcfce7; color: #15803d; }
+.sa-status-badge.pending { background: #fef3c7; color: #d97706; }
+
+.sa-desc {
+  font-size: 0.95rem;
+  color: #334155;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.sa-meta {
+  display: flex;
+  gap: 24px;
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed rgba(0,0,0,0.1);
+}
+
+.due-date { color: #ef4444; font-weight: 600; }
+
+.sa-action-area {
+  background: rgba(255,255,255,0.5);
+  border-radius: 12px;
+}
+
+.sa-upload-box {
+  padding: 16px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: rgba(248, 250, 252, 0.5);
+}
+
+.sa-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.file-input-hidden { display: none; }
+
+.file-label {
+  background: white;
+  border: 1px solid #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #475569;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+.file-label:hover { background: #f1f5f9; border-color: #94a3b8; }
+
+.file-name-display {
+  font-size: 0.85rem;
+  color: #64748b;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sa-submit-btn {
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(14,165,233,0.3);
+  transition: all 0.2s;
+}
+.sa-submit-btn:hover:not(:disabled) { transform: translateY(-1px); filter: brightness(1.1); }
+.sa-submit-btn:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; }
+
+.sa-submitted-box {
+  padding: 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+}
+.sa-submitted-box p { margin: 0 0 4px; color: #92400e; }
+
+.sa-feedback-box {
+  padding: 16px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+}
+.sf-marks { font-size: 1.1rem; color: #166534; margin-bottom: 8px; }
+.sf-comment { font-style: italic; color: #14532d; font-size: 0.95rem; margin-bottom: 12px; }
+.sf-file { font-size: 0.8rem; color: #166534; opacity: 0.8; }
+
+.mt-2 { margin-top: 16px; }
+
+@media (max-width: 600px) {
+  .sa-meta { flex-direction: column; gap: 10px; border-bottom: none; padding-bottom: 0; }
+  .sa-card-header { flex-direction: column; }
+  .sa-upload-row { flex-direction: column; align-items: stretch; }
+  .file-name-display { text-align: center; }
+}

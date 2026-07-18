@@ -1,0 +1,290 @@
+.slide-gen-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.slide-gen-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.slide-gen-header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.slide-gen-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.slide-gen-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+[data-theme="dark"] .slide-gen-card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.slide-gen-input-group label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: block;
+  color: var(--text-color);
+}
+
+.slide-gen-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.slide-gen-actions.btn-right {
+  justify-content: flex-end;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  border: none;
+}
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+
+.script-editor-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+.script-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.script-card {
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+[data-theme="dark"] .script-card {
+  background: rgba(15, 23, 42, 0.4);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.script-card-header h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  color: var(--text-color);
+}
+
+.narration-input {
+  background: rgba(108, 99, 255, 0.05);
+  border-color: rgba(108, 99, 255, 0.2);
+}
+
+[data-theme="dark"] .narration-input {
+  background: rgba(108, 99, 255, 0.1);
+  border-color: rgba(108, 99, 255, 0.3);
+}
+
+.spinner-small {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid white;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spinner-rotate 0.8s linear infinite;
+  vertical-align: middle;
+}
+
+/* ─── Google Slides Button ─────────────────────────────────────────────────── */
+.btn-gslides {
+  background: linear-gradient(135deg, #4285f4, #0d47a1);
+  color: white;
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gslides::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-gslides:hover::before {
+  left: 100%;
+}
+
+.btn-gslides:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(66, 133, 244, 0.35);
+}
+
+.btn-gslides:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ─── Google Slides Result Card ────────────────────────────────────────────── */
+.gslides-result-card {
+  background: linear-gradient(135deg, rgba(66, 133, 244, 0.08), rgba(13, 71, 161, 0.06));
+  border: 1.5px solid rgba(66, 133, 244, 0.25);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+[data-theme="dark"] .gslides-result-card {
+  background: linear-gradient(135deg, rgba(66, 133, 244, 0.12), rgba(13, 71, 161, 0.1));
+  border-color: rgba(66, 133, 244, 0.35);
+}
+
+.gslides-result-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  animation: bounceIn 0.6s ease;
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.gslides-result-card h3 {
+  font-size: 1.3rem;
+  margin: 0 0 0.3rem;
+  color: var(--text-color);
+}
+
+.gslides-result-card p {
+  color: var(--text-secondary);
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+}
+
+.gslides-result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.btn-gslides-open {
+  background: linear-gradient(135deg, #4285f4, #1a73e8);
+  color: white !important;
+  border: none;
+  font-weight: 600;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.btn-gslides-open:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(66, 133, 244, 0.35);
+}
+
+.btn-gslides-download {
+  background: linear-gradient(135deg, #34a853, #1e8e3e);
+  color: white;
+  border: none;
+  font-weight: 600;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.btn-gslides-download:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(52, 168, 83, 0.35);
+}
+
+.gslides-link-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.gslides-link-copy input {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid rgba(66, 133, 244, 0.25);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.gslides-link-copy input:focus {
+  outline: none;
+  border-color: #4285f4;
+}
+
+[data-theme="dark"] .gslides-link-copy input {
+  background: rgba(30, 41, 59, 0.5);
+  border-color: rgba(66, 133, 244, 0.3);
+  color: var(--text-secondary);
+}
+
+.copy-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+/* ─── Step indicator ───────────────────────────────────────────────────────── */
+.gslides-step {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(66, 133, 244, 0.08), rgba(66, 133, 244, 0.04)) !important;
+  border-color: rgba(66, 133, 244, 0.2) !important;
+}

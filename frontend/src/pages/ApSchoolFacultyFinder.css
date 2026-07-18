@@ -1,0 +1,332 @@
+.ap-finder-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #1e1b4b, #0f0b29, #02000a);
+  color: #f8fafc;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.ap-finder-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.ap-finder-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.ap-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #1e1b4b;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  padding: 6px 16px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2);
+  margin-bottom: 16px;
+}
+
+.ap-finder-header h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffffff 30%, #a5b4fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.ap-finder-header .subtitle {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.ap-finder-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 32px;
+}
+
+/* Search Card */
+.ap-search-card {
+  background: rgba(17, 12, 46, 0.65);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(165, 180, 252, 0.15);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.ap-search-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #c7d2fe;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(165, 180, 252, 0.1);
+  padding-bottom: 12px;
+}
+
+.ap-search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ap-search-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ap-search-form .form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.ap-search-form .form-select {
+  background: rgba(30, 27, 75, 0.6);
+  border: 1px solid rgba(165, 180, 252, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ap-search-form .form-select:focus:not(:disabled) {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.ap-search-form .form-select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ap-search-btn {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.ap-search-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(99, 102, 241, 0.4);
+}
+
+.ap-error-alert {
+  margin-top: 16px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* Results display */
+.ap-results-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.ap-results-placeholder {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 12, 46, 0.35);
+  border: 1px dashed rgba(165, 180, 252, 0.1);
+  border-radius: 24px;
+  padding: 40px;
+  text-align: center;
+  min-height: 400px;
+}
+
+.placeholder-logo {
+  height: 80px;
+  opacity: 0.2;
+  margin-bottom: 20px;
+}
+
+.ap-results-placeholder p {
+  color: #64748b;
+  max-width: 450px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.ap-result-card {
+  background: rgba(17, 12, 46, 0.65);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(165, 180, 252, 0.15);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+.ap-result-header {
+  border-bottom: 1px solid rgba(165, 180, 252, 0.1);
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+}
+
+.dise-badge {
+  display: inline-block;
+  background: rgba(99, 102, 241, 0.15);
+  color: #a5b4fc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  margin-bottom: 12px;
+}
+
+.ap-result-header h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.school-loc {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.ap-result-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.faculty-details h4, .activity-details h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #c7d2fe;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.faculty-details {
+  background: rgba(30, 27, 75, 0.3);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid rgba(165, 180, 252, 0.08);
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(165, 180, 252, 0.05);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row .label {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.detail-row .val {
+  color: #e2e8f0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.highlight-name {
+  color: #34d399 !important;
+  font-size: 0.95rem !important;
+}
+
+.activity-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.metric-box {
+  background: rgba(17, 12, 46, 0.5);
+  border: 1px solid rgba(165, 180, 252, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.metric-box:hover {
+  transform: translateY(-4px);
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.metric-box .num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #6366f1;
+  margin-bottom: 6px;
+}
+
+.metric-box .lbl {
+  display: block;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Animation */
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .ap-finder-layout {
+    grid-template-columns: 1fr;
+  }
+  .ap-result-body {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "slide": 1,
+    "title": "What is Chemical Bonding?",
+    "content": [
+      "Attracts atoms to share or transfer electrons",
+      "Forms the basis of all molecular structures",
+      "Determines physical and chemical properties"
+    ],
+    "narration": "Welcome! Today we'll explore the fundamental ways atoms stick together through chemical bonds, shaping everything from water to steel."
+  },
+  {
+    "slide": 2,
+    "title": "Ionic Bonding – Transfer of Electrons",
+    "content": [
+      "Metal gives up electrons; nonmetal accepts",
+      "Resulting ions attract electrostatically",
+      "Strong, high melting point solids"
+    ],
+    "narration": "In ionic bonding, electrons move completely from one atom to another, creating oppositely charged ions that lock together in a crystal lattice."
+  },
+  {
+    "slide": 3,
+    "title": "Covalent Bonding – Sharing Electrons",
+    "content": [
+      "Nonmetals share one or more electron pairs",
+      "Single, double, and triple bonds vary in strength",
+      "Presents directional character that defines molecular shape"
+    ],
+    "narration": "Covalent bonds arise when atoms share electrons to fill their outer shells, producing molecules with distinct geometries and reactivity."
+  },
+  {
+    "slide": 4,
+    "title": "Other Interactions – Metallic & Hydrogen Bonds",
+    "content": [
+      "Metallic bonds: delocalized electrons give conductivity and malleability",
+      "Hydrogen bonds: weak dipole–dipole attraction, crucial in biology",
+      "Bonds influence properties like melting point, solubility, and tensile strength"
+    ],
+    "narration": "Beyond ionic and covalent, metallic and hydrogen bonds provide the extra glue in metals and biological molecules, affecting everything from metalwork to DNA stability."
+  }
+]
